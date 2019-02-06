@@ -3,7 +3,7 @@ Copy the following code separately and import it from the clipboard.
 ## Danbooru
 > booru://RGFuYm9vcnVAaHR0cHNAZGFuYm9vcnUuZG9ubWFpLnVzQDBA
 
-## yandere.re
+## yande.re
 > booru://eWFuZGUucmVAaHR0cHNAeWFuZGUucmVAMUBjaG91amluLXN0ZWluZXItLXlvdXItcGFzc3dvcmQtLQ
 
 ## Konachan
