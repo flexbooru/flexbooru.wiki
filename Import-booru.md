@@ -1,5 +1,8 @@
 Copy the following code separately and import it from the clipboard.
 
+## Safebooru
+> booru://U2FmZWJvb3J1QGh0dHBzQHNhZmVib29ydS5kb25tYWkudXNAMEA
+
 ## Danbooru
 > booru://RGFuYm9vcnVAaHR0cHNAZGFuYm9vcnUuZG9ubWFpLnVzQDBA
 
