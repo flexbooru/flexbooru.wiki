@@ -11,3 +11,6 @@ Copy the following code separately and import it from the clipboard.
 
 ## Konachan
 > booru://S29uYWNoYW5AaHR0cHNAa29uYWNoYW4uY29tQDFAU28tSS1IZWFyZC1Zb3UtTGlrZS1NdXBraWRzLT8tLXlvdXItcGFzc3dvcmQtLQ
+
+## Sakugabooru
+> booru://U2FrdWdhYm9vcnVAaHR0cHNAd3d3LnNha3VnYWJvb3J1LmNvbUAxQGVyQCEkcmppYWpkMCQhZGthb3BjMzUwIVklKS0teW91ci1wYXNzd29yZC0t
