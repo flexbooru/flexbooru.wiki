@@ -1,16 +1,16 @@
 Copy the following code separately and import it from the clipboard.
 
 ## Safebooru
-> booru://U2FmZWJvb3J1QGh0dHBzQHNhZmVib29ydS5kb25tYWkudXNAMEA
+> booru://U2FmZWJvb3J1QEBAaHR0cHNAQEBzYWZlYm9vcnUuZG9ubWFpLnVzQEBAMEBAQA
 
 ## Danbooru
-> booru://RGFuYm9vcnVAaHR0cHNAZGFuYm9vcnUuZG9ubWFpLnVzQDBA
+> booru://RGFuYm9vcnVAQEBodHRwc0BAQGRhbmJvb3J1LmRvbm1haS51c0BAQDBAQEA
 
-## yande.re
-> booru://eWFuZGUucmVAaHR0cHNAeWFuZGUucmVAMUBjaG91amluLXN0ZWluZXItLXlvdXItcGFzc3dvcmQtLQ
+## Yande.re
+> booru://WWFuZGUucmVAQEBodHRwc0BAQHlhbmRlLnJlQEBAMUBAQGNob3VqaW4tc3RlaW5lci0teW91ci1wYXNzd29yZC0t
 
 ## Konachan
-> booru://S29uYWNoYW5AaHR0cHNAa29uYWNoYW4uY29tQDFAU28tSS1IZWFyZC1Zb3UtTGlrZS1NdXBraWRzLT8tLXlvdXItcGFzc3dvcmQtLQ
+> booru://S29uYWNoYW5AQEBodHRwc0BAQGtvbmFjaGFuLmNvbUBAQDFAQEBTby1JLUhlYXJkLVlvdS1MaWtlLU11cGtpZHMtPy0teW91ci1wYXNzd29yZC0t
 
 ## Sakugabooru
-> booru://U2FrdWdhYm9vcnVAaHR0cHNAd3d3LnNha3VnYWJvb3J1LmNvbUAxQGVyQCEkcmppYWpkMCQhZGthb3BjMzUwIVklKS0teW91ci1wYXNzd29yZC0t
+> booru://U2FrdWdhYm9vcnVAQEBodHRwc0BAQHd3dy5zYWt1Z2Fib29ydS5jb21AQEAxQEBAZXJAISRyamlhamQwJCFka2FvcGMzNTAhWSUpLS15b3VyLXBhc3N3b3JkLS0
