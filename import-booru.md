@@ -14,3 +14,8 @@ Copy the following code separately and import it from the clipboard.
 
 ## [Sakugabooru](https://www.sakugabooru.com)
 > booru://U2FrdWdhYm9vcnVAQEBodHRwc0BAQHd3dy5zYWt1Z2Fib29ydS5jb21AQEAxQEBAZXJAISRyamlhamQwJCFka2FvcGMzNTAhWSUpLS15b3VyLXBhc3N3b3JkLS0
+
+## 3dbooru
+> booru://M2Rib29ydUBAQGh0dHBAQEBiZWhvaW1pLm9yZ0BAQDJAQEBtZWdhbmVra28taGVhdmVuLS15b3VyLXBhc3N3b3JkLS0
+## Gelbooru
+> booru://R2VsYm9vcnVAQEBodHRwc0BAQGdlbGJvb3J1LmNvbUBAQDNAQEA
