@@ -1,1 +1,1 @@
-Welcome to the flexbooru wiki!
+[Docs](https://flexbooru.github.io/flexbooru/)
